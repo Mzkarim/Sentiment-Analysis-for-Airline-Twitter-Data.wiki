@@ -11,15 +11,15 @@ A number of airlines from different operators are operating in different routes 
 ### Statement of the Problem
 US airlines struggle to deliver a consistent, positive customer experience. Air travelers have stated issues related to their travel experiences in social media which needs to be analyzed so that air line operators can identify, understand and fix issues to improve the overall travel experience. 
 
-**Proposal
+### Proposal
 The purpose of this report is to perform a “Sentiment Analysis” job about problems of each major U.S. airlines regarding their services. I will classify tweets based on polarity. The classification of polarity function will allow us to classify some text as positive or negative. I will tokenize the texts and separate key words based on polarity. I will prepare a model with tokenized terms which will assist airline operators to understand traveller’s sentiment regarding their services. Finally, I will run Naïve Bayes to check the accuracy of the model.
 
-    * Perform sentiment analysis
-    * Perform exploratory data analysis
-    * Tokenize texts and build a model with unigrams
-    * Check the prediction of the model with reality through Naïve Bayes
+    *Perform sentiment analysis
+    *Perform exploratory data analysis
+    *Tokenize texts and build a model with unigrams
+    *Check the prediction of the model with reality through Naïve Bayes
 
-**2.0 Dataset
+### 2.0 Dataset
 
 I have used “Airline Twitter Sentiment” data set from “CrowdFlower” website.
 
