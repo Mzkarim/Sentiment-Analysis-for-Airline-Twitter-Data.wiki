@@ -14,10 +14,10 @@ US airlines struggle to deliver a consistent, positive customer experience. Air 
 ### Proposal
 The purpose of this report is to perform a “Sentiment Analysis” job about problems of each major U.S. airlines regarding their services. I will classify tweets based on polarity. The classification of polarity function will allow us to classify some text as positive or negative. I will tokenize the texts and separate key words based on polarity. I will prepare a model with tokenized terms which will assist airline operators to understand traveller’s sentiment regarding their services. Finally, I will run Naïve Bayes to check the accuracy of the model.
 
-    * Perform sentiment analysis
-    * Perform exploratory data analysis
-    * Tokenize texts and build a model with unigrams
-    * Check the prediction of the model with reality through Naïve Bayes
+    *  Perform sentiment analysis
+    *  Perform exploratory data analysis
+    *  Tokenize texts and build a model with unigrams
+    *  Check the prediction of the model with reality through Naïve Bayes
 
 ### 2.0 Dataset
 
@@ -33,24 +33,24 @@ However, the dataset has other 16 attributes which I have not considered for thi
 
 Source: http://www.crowdflower.com/data-for-everyone (added: February 12, 2015 by CrowdFlower)
 
-**3.0 Approach
+### 3.0 Approach
 
 An overview of the steps that I have considered for this sentiment analysis is stated below.
 
-*Step-1: Download dataset from CrowdFlower
+*  Step-1: Download dataset from CrowdFlower
 I have downloaded the raw dataset of “Airline Twitter Sentiment” from “CrowdFlower” website. This dataset contains 27 attributes. However, I have selected 6 attributes with 55783 observations for the analysis and saved the new dataset as “Airline” in csv file format.
 
-* Step-2: Import dataset into R
+*  Step-2: Import dataset into R
 After import the dataset into R I have first checked the data characteristics to understand the dataset and afterwards removed the duplicate data to avoid any data duplication.
 
-* Step-3: Install libraries
-I have installed libraries( given below) to perform the analysis.
+*  Step-3: Install libraries
+I have installed following libraries to perform the analysis.
 
-3.1 Library (sentiment) Sentiment is a R package with tools for sentiment analysis including Bayesian classifiers for positivity/negativity and emotion classification.
+****3.1 Library (sentiment) 
+Sentiment is a R package with tools for sentiment analysis including Bayesian classifiers for positivity/negativity and emotion classification.
 
-3.2 Library (tm) This is a text mining package. This package will be used to perform below tasks. 
-
-
+****3.2 Library (tm) 
+    This is a text mining package. This package will be used to perform below tasks. 
 
    *  Clean unstructured twitter texts to perform sentiment analysis (e.g. remove numbers,remove    
       punctuation,strip white space, remove words, stop words, stem document)
@@ -62,11 +62,14 @@ I have installed libraries( given below) to perform the analysis.
 
    *  Find associations in a document term or term document matrix (e.g. find assocs, find frequent terms)
 
-3.3 Library (plyr) Tools for splitting, applying and combining data (e.g. laply)
+*  3.3 Library (plyr) 
+    Tools for splitting, applying and combining data (e.g. laply)
 
-3.4 Library (Rstem) Rstem package provides an interface to C code that performs stemming on words.
+*  3.4 Library (Rstem) 
+    Rstem package provides an interface to C code that performs stemming on words.
 
-3.5 Library (SnowballC) An R interface to the C libstemmer library that implements Porter's word stemming algorithm for collapsing words to a common root to aid comparison of vocabulary.
+3.5 Library (SnowballC)
+ An R interface to the C libstemmer library that implements Porter's word stemming algorithm for collapsing words to a common root to aid comparison of vocabulary.
 
 3.6 Library (RWeka) Weka is a collection of machine learning algorithms for data mining tasks written in Java, containing tools for data pre-processing, classification, regression, clustering, association rules, and visualization.
 
