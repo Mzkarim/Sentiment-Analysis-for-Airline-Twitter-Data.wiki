@@ -2,7 +2,7 @@
 ### 1.0 Introduction
 Anyone who travels regularly recognizes that airlines struggle to deliver a consistent, positive customer experience. Through extensive interview and survey work, the American Customer Satisfaction Index (http://theacsi.org/) quantifies this impression. As a group, airlines fall close to the bottom of their industry rankings, just above the Postal Service, Health Insurance, Television and Internet Service companies. 
 
-image1
+![](https://github.com/naimulhuq/Capstone/raw/master/Graph/ACSI%20Industry%20Score.PNG)
 
 ### Brief context about the problem
 
@@ -112,6 +112,7 @@ In this step, I have cleaned the data (twitter texts) and prepared for sentiment
 **Step-5: Labeled tweets by polarity
 
 Tweets can be labeled either by emotion or polarity. In this analysis I have considered polarity option. In this phase, I have performed a series of tasks which are stated below.
+
 *5.1 Classify polarity
 
 I have used “Voter” algorithm to classify polarity. We can perform the same task through “Bayes” algorithm. I have labeled the twitter texts against – positive, negative and neutral.
@@ -129,6 +130,7 @@ From this matrix, I can now identify frequent words which are related to airline
 
 **Step-7: Tokenize texts
 In this step, I have tokenized the texts from “Airline” dataset so that I can prepare a model with tokenized terms.
+
 After tokenization, I have selected 100 most important terms based on frequency and created a data frame with unigrams labeled with polarity. This model will be used later as a sample of input to check the accuracy through Naïve Bayes algorithm.
 
 **Step-8: Build Model
@@ -146,7 +148,10 @@ The Naive Bayes makes the simplifying assumption that all the features are indep
 **4.0 Result
 
 *4.1 Sentiment analysis of Airline Tweets based on Polarity
-image2
+
+![](https://github.com/naimulhuq/Capstone/raw/master/Graph/plot%20distribution%20of%20Polarity.jpeg)
+
+![](https://github.com/naimulhuq/Capstone/raw/master/Graph/Polarity%20Count.JPG)
 
 **Interpretation
 
@@ -155,7 +160,8 @@ We have labeled the twitter texts against polarity – positive, negative and ne
 The finding confirms that there are issues related with travel experience which needs to be fixed. We will further analyze the negative tweets to identify the root cause of such negative experience of the travellers.
 
 **4.2 Comparison Cloud
-image 3
+
+![](https://github.com/naimulhuq/Capstone/raw/master/Graph/Comparison%20Cloud.jpeg)
 
 **Interpretation
 
@@ -166,8 +172,10 @@ From the above illustration, we can observe that a major area of the comparison 
 If we further analyze this cloud, we can state that the most dominant term is “Flight” and it is highlighted in the negative polarity region. Other few important terms from negative polarity region are – “Need”, “Get”, “Cancel”, “Reserve”, “Lost”, “Delay”, “Stuck” etc. We can also observe terms from positive polarity region such as; “Thanks”, “Help” etc. However, in this analysis we will primarily focus on terms from negative polarity region to justify our study purpose.
 
 **4.3 Word Cloud
-image 3
-image 4
+
+![](https://github.com/naimulhuq/Capstone/raw/master/Graph/Top%20100%20Words.jpeg)
+
+![](https://github.com/naimulhuq/Capstone/raw/master/Graph/Top%2050%20Terms.jpeg)
 
 **Interpretation
 In this phase of my analysis I have performed text mining activities with top 100 selected terms. These are the terms which occurred most frequently in the analysis dataset. 
@@ -211,15 +219,15 @@ From the above text mining analysis we have identified 3 broad areas where airli
 
 **4.5.1 Flight Schedule
 
-Most of the travellers have complaint about the effective schedule of airlines. It has been observed that most of the time negative experiences generated whenever a scheduled flight gets delayed or canceled. In that circumstance, passengers either required to pay extra amount to buy any alternate tickets or stay at airport for indefinite period.
+Most of the travelers have complaint about the effective schedule of airlines. It has been observed that most of the time negative experiences generated whenever a scheduled flight gets delayed or canceled. In that circumstance, passengers either required to pay extra amount to buy any alternate tickets or stay at airport for indefinite period.
 
 **4.5.2 Customer Service
 Airline passengers faced rude and unfriendly behavior from customer service representatives/agents/air crews/other flight attendances. This type of behavior always generated negative customer experience and impacted the brand image of an organization. During an event of flight delay or cancellation, such unprofessional behavior can fuel the dissatisfaction even more.
 
-**4.5.3 Baggage Security
-It has been observed that airline traveler's have an issue with lost baggage followed by flight cancellation or delay. In some cases, traveller reached the destination without baggage. This type of incident always raised question about the credibility and reliability of service provider.
+****4.5.3 Baggage Security
+It has been observed that airline traveler's have an issue with lost baggage followed by flight cancellation or delay. In some cases, traveler reached the destination without baggage. This type of incident always raised question about the credibility and reliability of service provider.
 
-**4.6 Recommendation
+### 4.6 Recommendation
 Following recommendation can be considered to resolve root causes and increase customer satisfaction.
 
     In case of any delay for a scheduled flight, airline operators should arrange meal for the travellers as a token of gesture. If the flight delays for a longer duration, hotel accommodation should be arranged with necessary meal voucher. In case of any cancellation, airline should take the responsibility to arrange an alternate plane from other available operators without any additional payment from the travellers. Most importantly, the customer service should update travellers on a frequent basis.
@@ -228,23 +236,25 @@ Following recommendation can be considered to resolve root causes and increase c
 
     When a passenger deposit his/her baggage it is airline’s responsibility to keep it in a secure place and return it to the passenger upon arrival in the destination. The airline authority should take measures to ensure that all the baggage’s transfer into the flight and handle carefully during shipment. In case of any lost occurrence, airline operators should take the responsibility to compensate the passenger and show their sincere effort to find it.
 
-**4.7 Naïve Bayes Model
+### 4.7 Naïve Bayes Model
 In this final step, I have used Naïve Bayes algorithm to check the accuracy of my model based on the unigrams. To check the model I have selected 100 most important terms / unigrams as sample. 
 
-IMAGE4
+![](https://github.com/naimulhuq/Capstone/raw/master/Graph/Confusion%20Matrix.JPG)
 
-**Evaluation phase:
+### Evaluation phase:
 
 I have predicted the classes of the test instances. I have checked prediction against reality.
-Performance criteria:
+
+### Performance Criteria:
 
 I have evaluated the performance through Confusion matrix. From the above summary table, we can observe that out of 14427 instances, we have correctly predicted all the 14427 instances. So, the accuracy level is 100%.
 
-We can observe that out of total 14427 instances, 4620 are negative instances and 3648 are positive instances. We also have 6159 neutral instances.
+It can observed that out of total 14427 instances, 4620 are negative instances and 3648 are positive instances. We also have 6159 neutral instances.
 
 So, we can summarize our result by stating that all these instances have an impact on the data-set or airline travelers travel experiences. Furthermore, we can state that it is a good model based on the accuracy result.
 
-**5.0 Conclusion
+### 5.0 Conclusion
+
 It is important for airline operators to understand traveler’s emotions and identify factors related to their services which might affect their brand preferences. Continuous improvement and ability to maintain high standard of service quality are essential elements for airline operators to sustain their business growth in a service driven industry.
 
 However, in recent times, it has been observed that US airlines are struggling to deliver a consistent, positive customer experience. Air travelers have stated numerous issues related to their travel experiences in social media. During this study, I have tried to identify the root causes behind such negative customer experiences by analyzing air traveler’s relevant tweets.
