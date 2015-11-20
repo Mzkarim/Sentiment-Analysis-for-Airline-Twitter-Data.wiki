@@ -50,7 +50,8 @@ I have installed following libraries to perform the analysis.
 Sentiment is a R package with tools for sentiment analysis including Bayesian classifiers for positivity/negativity and emotion classification.
 
 ### 3.2 Library (tm) 
-    This is a text mining package. This package will be used to perform below tasks. 
+
+* This is a text mining package. This package will be used to perform below tasks. 
 
 * Clean unstructured twitter texts to perform sentiment analysis (e.g. remove numbers,remove    
       punctuation,strip white space, remove words, stop words, stem document)
@@ -63,7 +64,8 @@ Sentiment is a R package with tools for sentiment analysis including Bayesian cl
 * Find associations in a document term or term document matrix (e.g. find assocs, find frequent terms)
 
 ### 3.3 Library (plyr) 
-    Tools for splitting, applying and combining data (e.g. laply)
+  
+  Tools for splitting, applying and combining data (e.g. laply)
 
 ### 3.4 Library (Rstem) 
     Rstem package provides an interface to C code that performs stemming on words.
@@ -239,6 +241,7 @@ Airline passengers faced rude and unfriendly behavior from customer service repr
 It has been observed that airline traveler's have an issue with lost baggage followed by flight cancellation or delay. In some cases, traveler reached the destination without baggage. This type of incident always raised question about the credibility and reliability of service provider.
 
 ### 4.6 Recommendation
+
 Following recommendation can be considered to resolve root causes and increase customer satisfaction.
 
     In case of any delay for a scheduled flight, airline operators should arrange meal for the travellers as a token of gesture. If the flight delays for a longer duration, hotel accommodation should be arranged with necessary meal voucher. In case of any cancellation, airline should take the responsibility to arrange an alternate plane from other available operators without any additional payment from the travellers. Most importantly, the customer service should update travellers on a frequent basis.
